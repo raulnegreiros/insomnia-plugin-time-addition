@@ -1,0 +1,32 @@
+{
+  "name": "insomnia-plugin-time-addition",
+  "version": "1.0.0",
+  "description": "An Insomnia plugin that adds a specified amount of time to the current time and displays the result in a chosen format.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Raul Negreiros",
+  "license": "MIT",
+  "insomnia": {
+    "name": "TimeAddition",
+    "displayName": "Time addition",
+    "description": "An Insomnia plugin that adds a specified amount of time to the current time and displays the result in a chosen format.",
+    "publisher": {
+      "name": "Raul Negreiros"
+    },
+    "unlisted": false
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raulnegreiros/insomnia-plugin-time-addition.git"
+  },
+  "keywords": [
+    "insomnia",
+    "plugin"
+  ],
+  "bugs": {
+    "url": "https://github.com/raulnegreiros/insomnia-plugin-time-addition/issues"
+  },
+  "homepage": "https://github.com/raulnegreiros/insomnia-plugin-time-addition#readme"
+}
